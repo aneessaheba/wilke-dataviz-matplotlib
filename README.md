@@ -101,7 +101,7 @@ pip install numpy pandas matplotlib scipy
 
 | File | Description |
 |---|---|
-| hw2-2.ipynb | Main notebook with all chapter implementations |
+| wilke_dataviz_ch2_to_ch5.ipynb | Main notebook with all chapter implementations |
 | ch2_aesthetics.png | Chapter 2 aesthetic mapping plots |
 | ch2_line_aesthetics.png | Chapter 2 line aesthetics |
 | ch3_coordinate_systems.png | Chapter 3 Cartesian vs polar |
