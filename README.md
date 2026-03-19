@@ -7,13 +7,9 @@ Matplotlib implementations of data visualization concepts from Wilke's Fundament
 **Author:** Anees Saheba Guddi
 **Repo:** https://github.com/aneessaheba/wilke-dataviz-matplotlib
 
----
-
 ## Overview
 
 This notebook walks through core visualization principles from Claus O. Wilke's textbook using Python and Matplotlib. Each chapter section includes working code examples and findings.
-
----
 
 ## Chapter 2 Aesthetic Mappings
 
@@ -24,8 +20,6 @@ Demonstrates how data values map to visual properties: position, color, shape, s
 - Line plots varying line type and line width
 
 **Key Finding:** Each aesthetic adds an independent dimension of information. Color and shape distinguish categories; size encodes continuous variables. Line type is useful for colorblind accessible figures.
-
----
 
 ## Chapter 3 Coordinate Systems and Axes
 
@@ -38,8 +32,6 @@ Covers Cartesian vs polar coordinate systems, linear vs logarithmic scales, and 
 
 **Key Finding:** Polar plots reveal cyclic patterns. Log scale surfaces proportional differences across wide numeric ranges. Aspect ratio affects perceived slope and variability.
 
----
-
 ## Chapter 4 Color Scales
 
 Explores the three roles of color in visualization: distinguishing categories (qualitative), encoding magnitude (sequential), and showing deviation from a midpoint (diverging).
@@ -51,8 +43,6 @@ Explores the three roles of color in visualization: distinguishing categories (q
 - Highlight color: single accent bar chart
 
 **Key Finding:** Each use case requires a different palette type. Diverging palettes center on zero; sequential palettes encode magnitude; qualitative palettes avoid implying order.
-
----
 
 ## Chapter 5 Directory of Visualizations
 
@@ -67,8 +57,6 @@ Surveys visualization types organized by data category: Amounts, Distributions, 
 
 **Key Finding:** Matching the chart type to the data type and question is critical. Each chart type has strengths suited to specific comparisons.
 
----
-
 ## Summary Table
 
 | Chapter | Key Concept | Visualizations | Finding |
@@ -77,8 +65,6 @@ Surveys visualization types organized by data category: Amounts, Distributions, 
 | Ch 3 | Coordinate Systems and Scale | Cartesian vs Polar, Log scale, Aspect ratio | Coordinate choice shapes perception |
 | Ch 4 | Color Scales | Qualitative, Sequential, Diverging, Highlight | Each color use case needs a different palette |
 | Ch 5 | Directory of Visualizations | Bars, distributions, proportions, scatter, time series | Chart type must match data type |
-
----
 
 ## Requirements
 
@@ -94,8 +80,6 @@ Install with:
 ```
 pip install numpy pandas matplotlib scipy
 ```
-
----
 
 ## Files
 
